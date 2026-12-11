@@ -1,0 +1,25 @@
+{
+  "name": "compose-classroom-tryout",
+  "version": "1.0.0",
+  "description": "Build and run a four-service notes app to see how a browser request travels through a typical web stack.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "prepare": "husky"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/asamaranayake/compose-classroom-tryout.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/asamaranayake/compose-classroom-tryout/issues"
+  },
+  "homepage": "https://github.com/asamaranayake/compose-classroom-tryout#readme",
+  "devDependencies": {
+    "husky": "^9.1.7"
+  }
+}
